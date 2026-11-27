@@ -5,257 +5,402 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>婉如生日宴｜80年代懷舊派對</title>
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;background:#34201b;color:#48271d;
- font-family:"Noto Sans TC",sans-serif;
+* {
+  box-sizing: border-box;
 }
-.hero{
- text-align:center;padding:48px 18px 35px;
- color:#ffe8b5;
- background:
- repeating-linear-gradient(135deg,#76251f 0 12px,#8d3025 12px 24px);
- border-bottom:8px double #d9ae62;
+
+body {
+  margin: 0;
+  color: #48271d;
+  font-family: "Noto Sans TC", sans-serif;
+
+  /* 使用 GitHub 上傳的邀請卡背景 */
+  background:
+    linear-gradient(
+      rgba(38, 20, 16, 0.48),
+      rgba(38, 20, 16, 0.58)
+    ),
+    url("invitation-bg.png") center center / cover fixed no-repeat;
+
+  background-color: #34201b;
 }
-.hero .retro{letter-spacing:5px;font-size:13px}
-.hero h1{font-size:42px;margin:20px 0 8px}
-.hero h2{font-size:19px;color:#f4d18c}
-.hero p{line-height:1.8}
-main{max-width:650px;margin:auto;padding:18px}
-.card{
- background:#f8e9c9;
- border:3px double #b17a3e;
- border-radius:13px;padding:22px;
- margin:18px 0;
- box-shadow:0 5px 15px #180e0b55;
+
+/* 頂部主視覺 */
+.hero {
+  text-align: center;
+  padding: 55px 18px 40px;
+  color: #ffe8b5;
+
+  background: rgba(105, 35, 27, 0.78);
+  border-bottom: 8px double #d9ae62;
+
+  backdrop-filter: blur(3px);
 }
-h3{
- color:#922f24;font-size:22px;
- border-bottom:2px dashed #b98b50;
- padding-bottom:10px;
+
+.hero .retro {
+  letter-spacing: 5px;
+  font-size: 13px;
 }
-.info{line-height:2.1;font-size:16px}
-.price{
- background:#8e2922;color:#ffe9b9;
- text-align:center;padding:20px;
- border-radius:12px;
+
+.hero h1 {
+  font-size: 42px;
+  margin: 20px 0 8px;
 }
-.price strong{font-size:32px}
-.schedule{
- display:grid;grid-template-columns:75px 1fr;
- gap:10px 8px;line-height:1.8;
+
+.hero h2 {
+  font-size: 19px;
+  color: #f4d18c;
 }
-.time{font-weight:bold;color:#9a3428}
-.tag{
- display:inline-block;background:#8f3025;
- color:#ffe7b3;padding:7px 13px;
- border-radius:20px;
+
+.hero p {
+  line-height: 1.8;
 }
-label{display:block;font-weight:bold;margin:15px 0 7px}
-input,select,textarea{
- width:100%;padding:12px;
- border:1px solid #b58c5d;border-radius:7px;
- font-size:16px;background:#fffdf7;
+
+/* 主要內容 */
+main {
+  max-width: 650px;
+  margin: auto;
+  padding: 18px;
 }
-textarea{min-height:75px}
-button{
- width:100%;padding:16px;
- background:#922f24;color:#fff0ca;
- border:0;border-radius:9px;
- font-size:18px;font-weight:bold;
+
+.card {
+  background: rgba(248, 233, 201, 0.96);
+  border: 3px double #b17a3e;
+  border-radius: 13px;
+  padding: 22px;
+  margin: 18px 0;
+  box-shadow: 0 5px 18px #180e0b66;
 }
-.total{
- font-size:24px;color:#962f25;
- font-weight:bold;margin:12px 0;
+
+h3 {
+  color: #922f24;
+  font-size: 22px;
+  border-bottom: 2px dashed #b98b50;
+  padding-bottom: 10px;
 }
-.small{font-size:13px;color:#80664b;line-height:1.7}
-footer{text-align:center;color:#f5d9a7;padding:30px}
+
+.info {
+  line-height: 2.1;
+  font-size: 16px;
+}
+
+.price {
+  background: #8e2922;
+  color: #ffe9b9;
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.price strong {
+  font-size: 32px;
+}
+
+.schedule {
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  gap: 10px 8px;
+  line-height: 1.8;
+}
+
+.time {
+  font-weight: bold;
+  color: #9a3428;
+}
+
+.tag {
+  display: inline-block;
+  background: #8f3025;
+  color: #ffe7b3;
+  padding: 7px 13px;
+  border-radius: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 15px 0 7px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #b58c5d;
+  border-radius: 7px;
+  font-size: 16px;
+  background: #fffdf7;
+}
+
+textarea {
+  min-height: 75px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  background: #922f24;
+  color: #fff0ca;
+  border: 0;
+  border-radius: 9px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b34330;
+}
+
+.total {
+  font-size: 24px;
+  color: #962f25;
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+.small {
+  font-size: 13px;
+  color: #80664b;
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  color: #f5d9a7;
+  padding: 30px;
+  background: rgba(55, 25, 20, 0.75);
+}
+
+/* 手機版調整 */
+@media (max-width: 600px) {
+  .hero {
+    padding: 40px 15px 30px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero h2 {
+    font-size: 17px;
+  }
+
+  main {
+    padding: 12px;
+  }
+
+  .card {
+    padding: 17px;
+    margin: 14px 0;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  .schedule {
+    grid-template-columns: 65px 1fr;
+    font-size: 14px;
+  }
+
+  .total {
+    font-size: 21px;
+  }
+}
 </style>
 </head>
+
 <body>
 
 <header class="hero">
- <div class="retro">WELCOME TO THE PARTY</div>
- <h1>婉如生日宴</h1>
- <h2>✦ 80年代懷舊派對 ✦</h2>
- <p>穿越時光・一起回到美好的年代！</p>
- <div class="tag">2027.03.31 WEDNESDAY</div>
+  <div class="retro">WELCOME TO THE PARTY</div>
+  <h1>婉如生日宴</h1>
+  <h2>✦ 80年代懷舊派對 ✦</h2>
+  <p>穿越時光・一起回到美好的年代！</p>
+  <div class="tag">2027.03.31 WEDNESDAY</div>
 </header>
 
 <main>
 
 <section class="card">
- <h3>🎂 生日宴邀請</h3>
- <div class="info">
- 📅 日期：2027年3月31日（三）<br>
- 🕚 入場時間：上午11:00<br>
- 🕛 午宴：上午11:15<br>
- 📍 地點：彰化縣伸港鄉進興二街34巷62號
- </div>
+  <h3>🎂 生日宴邀請</h3>
+  <div class="info">
+    📅 日期：2027年3月31日（三）<br>
+    🕚 入場時間：上午11:00<br>
+    🕛 午宴：上午11:15<br>
+    📍 地點：彰化縣伸港鄉進興二街34巷62號
+  </div>
 </section>
 
 <section class="card">
- <h3>🎉 活動流程</h3>
- <div class="schedule">
-  <span class="time">11:00</span><span>賓客入場</span>
-  <span class="time">11:10</span><span>主角登場</span>
-  <span class="time">11:15</span><span>午宴開始</span>
-  <span class="time">12:00</span><span>第一組表演（5分鐘）</span>
-  <span class="time">12:10</span><span>第二組表演（5分鐘）</span>
-  <span class="time">12:20</span><span>第三組表演（5分鐘）</span>
-  <span class="time">12:30</span><span>最佳古早味頒獎</span>
-  <span class="time">12:40</span><span>娃娃機幸運抽獎</span>
- </div>
+  <h3>🎉 活動流程</h3>
+  <div class="schedule">
+    <span class="time">11:00</span><span>賓客入場</span>
+    <span class="time">11:10</span><span>主角登場</span>
+    <span class="time">11:15</span><span>午宴開始</span>
+    <span class="time">12:00</span><span>第一組表演（5分鐘）</span>
+    <span class="time">12:10</span><span>第二組表演（5分鐘）</span>
+    <span class="time">12:20</span><span>第三組表演（5分鐘）</span>
+    <span class="time">12:30</span><span>最佳古早味頒獎</span>
+    <span class="time">12:40</span><span>娃娃機幸運抽獎</span>
+  </div>
 </section>
 
 <section class="card">
- <h3>👗 Dress Code</h3>
- <div class="info">
- <strong>80年代台灣傳統復古風格</strong><br>
- 花襯衫、牛仔褲、螢光色、大墊肩、
- 復古髮型及經典配件。<br>
- 一起穿出年代感！
- </div>
+  <h3>👗 Dress Code</h3>
+  <div class="info">
+    <strong>80年代台灣傳統復古風格</strong><br>
+    花襯衫、牛仔褲、螢光色、大墊肩、
+    復古髮型及經典配件。<br>
+    一起穿出年代感！
+  </div>
 </section>
 
 <section class="card">
- <h3>🎁 小禮物準備</h3>
- <div class="info">
- 每個家庭準備一份小禮物。<br>
- <strong>預算 NT$200 以內</strong>
- </div>
+  <h3>🎁 小禮物準備</h3>
+  <div class="info">
+    每個家庭準備一份小禮物。<br>
+    <strong>預算 NT$200 以內</strong>
+  </div>
 </section>
 
 <section class="card price">
- <h3 style="color:#ffe9b9;border-color:#d8ae69">活動費用</h3>
- <strong>NT$700</strong>
- <p>每位大人</p>
- <h2>小朋友免費</h2>
+  <h3 style="color:#ffe9b9;border-color:#d8ae69">
+    活動費用
+  </h3>
+  <strong>NT$700</strong>
+  <p>每位大人</p>
+  <h2>小朋友免費</h2>
 </section>
 
 <form id="rsvp">
 
 <section class="card">
- <h3>📝 家庭報名資料</h3>
+  <h3>📝 家庭報名資料</h3>
 
- <label>家庭名稱／聯絡人 *</label>
- <input name="family" required placeholder="請輸入家庭名稱">
+  <label>家庭名稱／聯絡人 *</label>
+  <input name="family" required placeholder="請輸入家庭名稱">
 
- <label>聯絡電話 *</label>
- <input name="phone" type="tel" required>
+  <label>聯絡電話 *</label>
+  <input name="phone" type="tel" required>
 
- <label>出席狀況 *</label>
- <select name="attendance" required>
-  <option value="確定出席">確定出席</option>
-  <option value="可能出席">可能出席</option>
-  <option value="無法出席">無法出席</option>
- </select>
+  <label>出席狀況 *</label>
+  <select name="attendance" required>
+    <option value="確定出席">確定出席</option>
+    <option value="可能出席">可能出席</option>
+    <option value="無法出席">無法出席</option>
+  </select>
 
- <label>大人人數 *</label>
- <input id="adults" name="adults" type="number"
- min="0" value="1" required>
+  <label>大人人數 *</label>
+  <input id="adults" name="adults" type="number"
+  min="0" value="1" required>
 
- <label>小孩人數（免費）</label>
- <input id="kids" name="kids" type="number"
- min="0" value="0">
+  <label>小孩人數（免費）</label>
+  <input id="kids" name="kids" type="number"
+  min="0" value="0">
 
- <div class="total" id="fee">應繳費用：NT$700</div>
+  <div class="total" id="fee">應繳費用：NT$700</div>
 </section>
 
 <section class="card">
- <h3>🍽️ 飲食調查</h3>
+  <h3>🍽️ 飲食調查</h3>
 
- <label>葷食人數</label>
- <input name="meat" type="number" min="0" value="0">
+  <label>葷食人數</label>
+  <input name="meat" type="number" min="0" value="0">
 
- <label>素食人數</label>
- <input name="vegetarian" type="number" min="0" value="0">
+  <label>素食人數</label>
+  <input name="vegetarian" type="number" min="0" value="0">
 
- <label>蛋奶素人數</label>
- <input name="ovo_lacto" type="number" min="0" value="0">
+  <label>蛋奶素人數</label>
+  <input name="ovo_lacto" type="number" min="0" value="0">
 
- <label>全素人數</label>
- <input name="vegan" type="number" min="0" value="0">
+  <label>全素人數</label>
+  <input name="vegan" type="number" min="0" value="0">
 
- <label>忌口食物</label>
- <textarea name="avoid" placeholder="例如：牛肉、羊肉、海鮮"></textarea>
+  <label>忌口食物</label>
+  <textarea name="avoid" placeholder="例如：牛肉、羊肉、海鮮"></textarea>
 
- <label>食物過敏及注意事項</label>
- <textarea name="allergy" placeholder="請填寫過敏食物及注意事項，沒有請填無"></textarea>
+  <label>食物過敏及注意事項</label>
+  <textarea name="allergy" placeholder="請填寫過敏食物及注意事項，沒有請填無"></textarea>
 </section>
 
 <section class="card">
- <h3>🎤 家庭才藝表演</h3>
+  <h3>🎤 家庭才藝表演</h3>
 
- <p>每個家庭至少準備一項才藝！</p>
+  <p>每個家庭至少準備一項才藝！</p>
 
- <label>表演項目</label>
- <select name="talent">
-  <option>唱歌</option>
-  <option>跳舞</option>
-  <option>樂器演奏</option>
-  <option>模仿秀</option>
-  <option>趣味短劇</option>
-  <option>魔術表演</option>
-  <option>親子表演</option>
-  <option>其他</option>
- </select>
+  <label>表演項目</label>
+  <select name="talent">
+    <option>唱歌</option>
+    <option>跳舞</option>
+    <option>樂器演奏</option>
+    <option>模仿秀</option>
+    <option>趣味短劇</option>
+    <option>魔術表演</option>
+    <option>親子表演</option>
+    <option>其他</option>
+  </select>
 
- <label>表演內容</label>
- <textarea name="performance"></textarea>
+  <label>表演內容</label>
+  <textarea name="performance"></textarea>
 
- <label>需要準備的器具／設備</label>
- <textarea name="equipment"
- placeholder="例如：麥克風、音響、樂器、播放音樂的手機、道具"></textarea>
+  <label>需要準備的器具／設備</label>
+  <textarea name="equipment"
+  placeholder="例如：麥克風、音響、樂器、播放音樂的手機、道具"></textarea>
 </section>
 
 <section class="card">
- <h3>🎊 最後確認</h3>
+  <h3>🎊 最後確認</h3>
 
- <label>80年代 Dress Code</label>
- <select name="dress">
-  <option>可以配合</option>
-  <option>需要準備時間</option>
-  <option>需要協助</option>
- </select>
+  <label>80年代 Dress Code</label>
+  <select name="dress">
+    <option>可以配合</option>
+    <option>需要準備時間</option>
+    <option>需要協助</option>
+  </select>
 
- <label>其他備註</label>
- <textarea name="remarks"></textarea>
+  <label>其他備註</label>
+  <textarea name="remarks"></textarea>
 
- <p class="small">
- 每個家庭準備一份200元以內的小禮物。
- </p>
+  <p class="small">
+    每個家庭準備一份200元以內的小禮物。
+  </p>
 
- <button type="submit">送出生日宴報名 🎉</button>
- <p id="message" class="small"></p>
+  <button type="submit">送出生日宴報名 🎉</button>
+  <p id="message" class="small"></p>
 </section>
 
 </form>
 </main>
 
 <footer>
- 婉如生日宴 © 2027<br>
- 期待與大家共度美好時光！
+  婉如生日宴 © 2027<br>
+  期待與大家共度美好時光！
 </footer>
 
 <script>
-const adults=document.getElementById("adults");
-const kids=document.getElementById("kids");
-const fee=document.getElementById("fee");
+const adults = document.getElementById("adults");
+const kids = document.getElementById("kids");
+const fee = document.getElementById("fee");
 
-function updateFee(){
- const a=Math.max(0,Number(adults.value)||0);
- fee.textContent="應繳費用：NT$"+(a*700).toLocaleString("zh-TW");
+function updateFee() {
+  const a = Math.max(0, Number(adults.value) || 0);
+  fee.textContent =
+    "應繳費用：NT$" + (a * 700).toLocaleString("zh-TW");
 }
-adults.addEventListener("input",updateFee);
-kids.addEventListener("input",updateFee);
 
-document.getElementById("rsvp").addEventListener("submit",function(e){
- e.preventDefault();
- document.getElementById("message").textContent=
- "表單測試完成！正式雲端報名功能將於下一階段啟用。";
+adults.addEventListener("input", updateFee);
+kids.addEventListener("input", updateFee);
+
+document.getElementById("rsvp").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  document.getElementById("message").textContent =
+    "表單測試完成！正式雲端報名功能將於下一階段啟用。";
 });
 </script>
+
 </body>
 </html>
